@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there 👋, I'm Emmanuel
 
-<!--
-**IDOKZ/IDOKZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a student and aspiring full-stack developer from Nigeria, passionate about building useful software and continuously improving my skills.
 
-Here are some ideas to get you started:
+I'm currently learning PHP and MySQL while working on projects that solve real-world problems and help me become a better developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 What I'm Working On
+
+- 📂 A Windows application that can hide files by making them Hidden and System files.
+- 🌱 Learning PHP, MySQL, and backend development.
+- 💡 Exploring software development through personal projects.
+
+## 💻 Technologies
+
+**Languages**
+- PHP
+- HTML
+- CSS
+
+**Currently Learning**
+- MySQL
+- JavaScript
+- Better backend architecture
+
+## 🎯 Goals
+
+- Build software people find useful.
+- Contribute to open-source projects.
+- Learn more about cybersecurity and cloud computing.
+- Turn programming into a career.
+
+## 📖 A Little About Me
+
+I recently graduated from secondary school and I'm preparing for university.
+
+I enjoy solving problems with code, learning new technologies, and challenging myself with projects that teach me something new.
+
+> *"Every expert was once a beginner who kept going."*
+
+Thanks for stopping by! 👋
